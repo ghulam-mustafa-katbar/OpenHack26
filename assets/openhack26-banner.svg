@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09051A"/>
+      <stop offset=".55" stop-color="#16052F"/>
+      <stop offset="1" stop-color="#09051A"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D946EF"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#A3FF12"/>
+      <stop offset="1" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="600" rx="24" fill="url(#bg)"/>
+  <rect width="1600" height="600" rx="24" fill="url(#grid)"/>
+  <circle cx="1370" cy="85" r="220" fill="#7C3AED" fill-opacity=".12"/>
+  <circle cx="1370" cy="85" r="150" fill="none" stroke="#D946EF" stroke-opacity=".18"/>
+  <g opacity=".9" stroke="#A3FF12" stroke-width="3">
+    <path d="M1080 470L1140 410V330L1200 270V190"/>
+    <path d="M1140 410H1260L1320 350V270"/>
+    <path d="M1260 410V490L1380 430V350"/>
+  </g>
+  <g fill="#A3FF12">
+    <circle cx="1080" cy="470" r="8"/><circle cx="1140" cy="330" r="8"/>
+    <circle cx="1200" cy="190" r="8"/><circle cx="1320" cy="350" r="8"/>
+    <circle cx="1380" cy="350" r="8"/>
+  </g>
+  <g transform="translate(88 92)">
+    <rect width="82" height="82" rx="18" fill="url(#purple)" fill-opacity=".18" stroke="#D946EF" stroke-width="3"/>
+    <path d="M41 18L62 30V54L41 66L20 54V30L41 18Z" stroke="#F5F3FF" stroke-width="7"/>
+    <path d="M41 18V41M20 30L41 41L62 30M41 41V66" stroke="#A3FF12" stroke-width="5"/>
+  </g>
+  <text x="190" y="150" fill="#A3FF12" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="7">OPEN SOURCE BUILD CHALLENGE</text>
+  <text x="88" y="285" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="118" font-weight="800" letter-spacing="-5">OPENHACK</text>
+  <text x="88" y="390" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="118" font-weight="800" letter-spacing="-5">'26</text>
+  <rect x="270" y="332" width="390" height="8" rx="4" fill="url(#lime)"/>
+  <text x="88" y="470" fill="#E9D5FF" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="2">THINK  •  BUILD  •  PUSH</text>
+  <g transform="translate(88 510)">
+    <rect width="224" height="48" rx="24" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".16"/>
+    <text x="112" y="31" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">13–14 OCT 2026</text>
+    <rect x="244" width="188" height="48" rx="24" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".16"/>
+    <text x="338" y="31" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">24 HOURS</text>
+    <rect x="452" width="178" height="48" rx="24" fill="#A3FF12" fill-opacity=".12" stroke="#A3FF12" stroke-opacity=".5"/>
+    <text x="541" y="31" text-anchor="middle" fill="#CFFFA3" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">2ND EDITION</text>
+  </g>
+</svg>
